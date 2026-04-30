@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<katalog>
+    <kniha>
+        <isbn>154665546</isbn>
+        <nazev>kniha!</nazev>
+        <autor>
+            <jmeno>Stepan</jmeno>
+            <prijmeni>Andrlik</prijmeni>
+        </autor>
+        <vydavatel>
+            <nazevVydavatele>Albatros</nazevVydavatele>
+            <rokVydani>2026</rokVydani>
+        </vydavatel>
+        <seznamZanru>
+            <zanr>Roman</zanr>
+            <zanr>Povidka</zanr>
+        </seznamZanru>
+    </kniha>
+</katalog>
